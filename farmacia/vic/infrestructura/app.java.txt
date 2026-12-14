@@ -1,0 +1,47 @@
+package vic;
+
+import vic.dominio.Medicina;
+import vic.infraestructura.MedicinaRepositorioTXT;
+import vic.infraestructura.MedicinaRepositorioJSON;
+import java.util.List;
+import java.util.Arraylist;
+
+public class App{
+    public static void main(String[] args){
+        try
+        {
+            if ( args.length != 2 ) {
+                System.out.println("Error: Se requiere el nombre del archivo y su tipo (JSON o TXT)");
+                return;
+            }
+
+            String nombreArchivo = args[0];
+            String tipoArchivo = args[1];
+
+            // Caso 1: archivo TXT
+            if (tipoArchivo.equals("TXT")){
+		MedicinaRepositorioTXT repo= new MedicinaRepositorioTXT(nombreArchivo)
+		 lista = repo.getall();
+		}
+
+            } else if (tipoArchivo.equals("JSON")){ // Caso 2: archivo JSON
+		MedicinaRepositorioJSON repo= new MedicinaRepositorioJSON(nombreArchivo)
+		 lista = repo.getall();
+
+            }
+	for(Medicina medicina: lista)
+
+            System.out.println(" - "+
+                               medicina.getCodigo() + ": " +
+                               medicina.getNombre() + " " +
+				medicina.getLaboratorio() + " " +
+                               medicina.getCantidad() + " " +
+                               medicina.getPrecio());
+	}
+
+	MedicinaConsola consola = new MedicinaConsola();
+	consola.show(lista)
+	
+    }
+}
+		
