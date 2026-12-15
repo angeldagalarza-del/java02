@@ -9,7 +9,7 @@
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <exec.mainClass>Java02</exec.mainClass>
+    <exec.mainClass>vic.App</exec.mainClass>
   </properties>
 
   <!-- Bibliotecas externas que necesita el proyecto -->
@@ -36,6 +36,16 @@
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.13.0</version>
+      </plugin>
+
+      <!-- Plugin para ejecutar la aplicación: mvn exec:java -Dexec.args="datos.txt TXT" -->
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.5.0</version>
+        <configuration>
+          <mainClass>${exec.mainClass}</mainClass>
+        </configuration>
       </plugin>
 
       <!-- Plugin encargado de ejecutar las pruebas unitarias -->
