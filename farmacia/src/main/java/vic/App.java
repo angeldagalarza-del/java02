@@ -1,40 +1,27 @@
 package vic;
 
 import vic.dominio.Medicina;
+import vic.presentacion.MedicinaHTML;
 import vic.infraestructura.MedicinaRepositorio;
-import vic.infraestructura.MedicinaRepositorioJSON;
-import vic.infraestructura.MedicinaRepositorioTXT;
-import vic.presentacion.MedicinaConsola;
+import vic.aplicacion.MedicinaRepositorioFactory;
+
 import java.util.List;
+import java.util.ArrayList;
 
-public class App {
-    public static void main(String[] args) {
-        try {
-            if (args.length != 2) {
-                System.out.println("Error: Se requiere el nombre del archivo y su tipo (JSON o TXT)");
-                return;
-            }
+public class App{
+  public static void main(String[] args){
 
-            String nombreArchivo = args[0];
-            String tipoArchivo = args[1];
+    Configuracion config = Configuracion.get();
 
-            MedicinaRepositorio repo;
-            if (tipoArchivo.equalsIgnoreCase("TXT")) {          // Caso 1: archivo TXT
-                repo = new MedicinaRepositorioTXT(nombreArchivo);
-            } else if (tipoArchivo.equalsIgnoreCase("JSON")) {  // Caso 2: archivo JSON
-                repo = new MedicinaRepositorioJSON(nombreArchivo);
-            } else {
-                System.out.println("Error: Tipo de archivo no soportado. Usa JSON o TXT.");
-                return;
-            }
+    MedicinaRepositorio repo = MedicinaRepositorioFactory.get(
+                                 config.getTipoArchivo(),
+                                 config.getNombreArchivo() );
+    List<Medicina> lista = repo.getAll();
 
-            List<Medicina> lista = repo.getAll();
+    MedicinaHTML html = new MedicinaHTML();
+    html.show(lista);
 
-            MedicinaConsola consola = new MedicinaConsola();
-            consola.show(lista);
-
-        } catch (Exception e) {
-            System.out.println("Error al leer los datos del archivo: " + e.getMessage());
-        }
-    }
+  }
 }
+
+

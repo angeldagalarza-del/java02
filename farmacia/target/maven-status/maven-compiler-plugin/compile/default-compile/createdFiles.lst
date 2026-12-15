@@ -1,6 +1,0 @@
-vic\dominio\Medicina.class
-vic\presentacion\MedicinaConsola.class
-vic\infraestructura\MedicinaRepositorioTXT.class
-vic\infraestructura\MedicinaRepositorio.class
-vic\App.class
-vic\infraestructura\MedicinaRepositorioJSON.class
