@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+&#x20;   <meta charset="UTF-8">
+
+&#x20;   <title>Lista de Medicinas</title>
+
+</head>
+
+<body>
+
+&#x20;   <h1>ListaMedicinas</h1>
+
+&#x20;   <ListaMedicinas>
+
+</body>
+
+</html>
+

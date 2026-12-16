@@ -1,0 +1,23 @@
+[
+	{
+		"codigo": "POO01",
+		"nombre": "Paracetamol",
+		"laboratorio": "Bayer",
+		"cantidad": 15,
+		"precio": 0.95
+	},
+	{
+		"codigo": "AOO01",
+		"nombre": "Acetaminofen",
+		"laboratorio": "MK",
+		"cantidad": 45,
+		"precio": 1.06
+	},
+	{
+		"codigo": "ASO01",
+		"nombre": "Aspirina",
+		"laboratorio": "Bayer",
+		"cantidad": 36,
+		"precio": 2.45
+	}
+]
