@@ -1,0 +1,14 @@
+vic\App.class
+vic\presentacion\MedicinaVentana.class
+vic\presentacion\MedicinaSalida.class
+vic\infraestructura\MedicinaRepositorio.class
+vic\aplicacion\ConfiguracionFactory.class
+vic\dominio\Medicina.class
+vic\presentacion\MedicinaConsola.class
+vic\aplicacion\MedicinaRepositorioFactory.class
+vic\aplicacion\MedicinaSalidaFactory.class
+vic\aplicacion\ConfiguracionServicio.class
+vic\dominio\Configuracion.class
+vic\presentacion\MedicinaHTML.class
+vic\infraestructura\MedicinaRepositorioTXT.class
+vic\infraestructura\MedicinaRepositorioJSON.class

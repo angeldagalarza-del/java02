@@ -1,3 +1,8 @@
 P23;Paracetamol Forte;BAYER;0.95;15
 A10;Acetaminofen;MK;1.45;20
 AS01;Aspirina;MK;0.50;25
+I05;Ibuprofeno 400mg;GENFAR;0.80;40
+A20;Amoxicilina 500mg;TECNOQUIMICAS;2.10;30
+O15;Omeprazol 20mg;LIFE;1.75;18
+L03;Loratadina 10mg;BAYER;0.65;50
+D07;Diclofenaco 50mg;MK;0.90;22

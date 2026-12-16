@@ -1,25 +1,58 @@
 [
-	{
-	"codigo":"P23",
-	"nombre":"Paracetamol Forte",
-	"laboratorio":"BAYER",
-	"precio":"0.95",
-	"cantidad":"15"
-	},
-	{
-	"codigo":"A10",
-	"nombre":"Acetaminofen",
-	"laboratorio":"MK",
-	"precio":"1.45",
-	"cantidad":"20"
-	},
-	{
-	"codigo":"AS01",
-	"nombre":"Aspirina",
-	"laboratorio":"MK",
-	"precio":"0.50",
-	"cantidad":"25"
-	}
-
-
+  {
+    "codigo": "P23",
+    "nombre": "Paracetamol Forte",
+    "laboratorio": "BAYER",
+    "precio": 0.95,
+    "cantidad": 15
+  },
+  {
+    "codigo": "A10",
+    "nombre": "Acetaminofen",
+    "laboratorio": "MK",
+    "precio": 1.45,
+    "cantidad": 20
+  },
+  {
+    "codigo": "AS01",
+    "nombre": "Aspirina",
+    "laboratorio": "MK",
+    "precio": 0.5,
+    "cantidad": 25
+  },
+  {
+    "codigo": "I05",
+    "nombre": "Ibuprofeno 400mg",
+    "laboratorio": "GENFAR",
+    "precio": 0.8,
+    "cantidad": 40
+  },
+  {
+    "codigo": "A20",
+    "nombre": "Amoxicilina 500mg",
+    "laboratorio": "TECNOQUIMICAS",
+    "precio": 2.1,
+    "cantidad": 30
+  },
+  {
+    "codigo": "O15",
+    "nombre": "Omeprazol 20mg",
+    "laboratorio": "LIFE",
+    "precio": 1.75,
+    "cantidad": 18
+  },
+  {
+    "codigo": "L03",
+    "nombre": "Loratadina 10mg",
+    "laboratorio": "BAYER",
+    "precio": 0.65,
+    "cantidad": 50
+  },
+  {
+    "codigo": "D07",
+    "nombre": "Diclofenaco 50mg",
+    "laboratorio": "MK",
+    "precio": 0.9,
+    "cantidad": 22
+  }
 ]

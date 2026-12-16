@@ -1,8 +1,14 @@
-C:\progs\Java02\farmacia\src\main\java\vic\aplicacion\MedicinaRepositorio.java
-C:\progs\Java02\farmacia\src\main\java\vic\App.java
-C:\progs\Java02\farmacia\src\main\java\vic\dominio\Medicina.java
-C:\progs\Java02\farmacia\src\main\java\vic\infraestructura\MedicinaRepositorio.java
-C:\progs\Java02\farmacia\src\main\java\vic\infraestructura\MedicinaRepositorioJSON.java
-C:\progs\Java02\farmacia\src\main\java\vic\infraestructura\MedicinaRepositorioTXT.java
-C:\progs\Java02\farmacia\src\main\java\vic\presentacion\MedicinaConsola.java
-C:\progs\Java02\farmacia\src\main\java\vic\presentacion\MedicinaHTML.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\aplicacion\ConfiguracionFactory.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\aplicacion\ConfiguracionServicio.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\aplicacion\MedicinaRepositorioFactory.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\aplicacion\MedicinaSalidaFactory.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\App.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\dominio\Configuracion.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\dominio\Medicina.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\infraestructura\MedicinaRepositorio.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\infraestructura\MedicinaRepositorioJSON.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\infraestructura\MedicinaRepositorioTXT.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\presentacion\MedicinaConsola.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\presentacion\MedicinaHTML.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\presentacion\MedicinaSalida.java
+C:\Users\LAB307P1\Downloads\Java02_corregido (1)\Java02\farmacia\src\main\java\vic\presentacion\MedicinaVentana.java

@@ -1,8 +1,10 @@
 [
-{ "tipoArchivo"  :"JSON"
-  "nombreArchivo":"datos.json"
-   "tipoSalida"  :"HTML"
-   "nombreArchivoHTML": "lista.html"
-   "nombrePlantillaHTML" : "PlantillaHTML.TXT"
-}
+  {
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos.json",
+    "tipoSalida": "Ventana",
+    "nombreArchivoHTML": "lista.html",
+    "nombrePlantillaHTML": "PlantillaHTML.txt"
+  }
 ]
+

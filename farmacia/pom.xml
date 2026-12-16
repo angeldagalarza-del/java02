@@ -18,7 +18,7 @@
     <dependency>
       <groupId>com.google.code.gson</groupId>
       <artifactId>gson</artifactId>
-      <version>2.15.0</version>
+      <version>2.11.0</version>
     </dependency>
 
     <!-- JUnit 5: creación de pruebas unitarias -->
@@ -38,7 +38,7 @@
         <version>3.13.0</version>
       </plugin>
 
-      <!-- Plugin para ejecutar la aplicación: mvn exec:java -Dexec.args="datos.txt TXT" -->
+      <!-- Plugin para ejecutar la aplicación: mvn exec:java -Dexec.args="" -->
       <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>exec-maven-plugin</artifactId>
