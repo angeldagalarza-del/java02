@@ -1,9 +1,10 @@
 package vic.presentacion;
 
-import vic.dominio.Medicina;
+import java.awt.BorderLayout;
 import java.util.List;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+import vic.dominio.Medicina;
 
 public class MedicinaVentana implements MedicinaSalida {
     // Atributos
@@ -29,6 +30,7 @@ public class MedicinaVentana implements MedicinaSalida {
         ventana.setSize(largo, alto);
         ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         ventana.setLocationRelativeTo(null);
+        ventana.setLayout(new BorderLayout(10, 10)); // 1. Configurar BorderLayout
 
         // Configurar la tabla
         String[] columnas = {"Código", "Medicina", "Laboratorio", "Precio", "Cantidad"};
@@ -46,8 +48,13 @@ public class MedicinaVentana implements MedicinaSalida {
         }
 
         JTable tabla = new JTable(modelo);
-        JScrollPane panel = new JScrollPane(tabla);
-        ventana.add(panel);
+        JScrollPane panelTabla = new JScrollPane(tabla);
+
+        // 2. Crear el formulario y agregar ambos a la ventana
+        MedicinaFormulario formulario = new MedicinaFormulario();
+        ventana.add(formulario.getPanel(), BorderLayout.WEST);   // Formulario a la izquierda
+        ventana.add(panelTabla, BorderLayout.CENTER);            // Tabla en el centro
+
         ventana.setVisible(true);
     }
 }
