@@ -1,6 +1,8 @@
 package vic.presentacion;
 
+import java.awt.BorderLayout;
 import java.awt.GridLayout;
+import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
@@ -33,27 +35,31 @@ public class MedicinaFormulario {
         JButton btnGrabar = new JButton("Grabar");
         JButton btnBorrar = new JButton("Borrar");
 
-        // Creación de panel que contiene el formulario
-       this.panel = new JPanel(new GridLayout(6, 2, 5, 5));
+        // Panel interno con la cuadrícula de 6x2
+        JPanel panelCampos = new JPanel(new GridLayout(6, 2, 5, 8));
+        panelCampos.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
 
+        panelCampos.add(lblCodigo);
+        panelCampos.add(txtCodigo);
 
-        panel.add(lblCodigo);
-        panel.add(txtCodigo);
+        panelCampos.add(lblNombre);
+        panelCampos.add(txtNombre);
 
-        panel.add(lblNombre);
-        panel.add(txtNombre);
+        panelCampos.add(lblLaboratorio);
+        panelCampos.add(txtLaboratorio);
 
-        panel.add(lblLaboratorio);
-        panel.add(txtLaboratorio);
+        panelCampos.add(lblPrecio);
+        panelCampos.add(txtPrecio);
 
-        panel.add(lblPrecio);
-        panel.add(txtPrecio);
+        panelCampos.add(lblCantidad);
+        panelCampos.add(txtCantidad);
 
-        panel.add(lblCantidad);
-        panel.add(txtCantidad);
+        panelCampos.add(btnGrabar);
+        panelCampos.add(btnBorrar);
 
-        panel.add(btnGrabar);
-        panel.add(btnBorrar);
+        // Panel principal que mantiene el formulario compacto arriba a la izquierda
+        this.panel = new JPanel(new BorderLayout());
+        this.panel.add(panelCampos, BorderLayout.NORTH);
     }
 
     // Métodos

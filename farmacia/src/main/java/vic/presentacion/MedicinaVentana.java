@@ -30,7 +30,7 @@ public class MedicinaVentana implements MedicinaSalida {
         ventana.setSize(largo, alto);
         ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         ventana.setLocationRelativeTo(null);
-        ventana.setLayout(new BorderLayout(10, 10)); // 1. Configurar BorderLayout
+        ventana.setLayout(new BorderLayout(10, 10));
 
         // Configurar la tabla
         String[] columnas = {"Código", "Medicina", "Laboratorio", "Precio", "Cantidad"};
@@ -50,10 +50,14 @@ public class MedicinaVentana implements MedicinaSalida {
         JTable tabla = new JTable(modelo);
         JScrollPane panelTabla = new JScrollPane(tabla);
 
-        // 2. Crear el formulario y agregar ambos a la ventana
+        // Crear el formulario y envolverlo en NORTH para que los cuadros NO se estiren
         MedicinaFormulario formulario = new MedicinaFormulario();
-        ventana.add(formulario.getPanel(), BorderLayout.WEST);   // Formulario a la izquierda
-        ventana.add(panelTabla, BorderLayout.CENTER);            // Tabla en el centro
+        JPanel panelIzquierdo = new JPanel(new BorderLayout());
+        panelIzquierdo.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 0)); // Margen opcional
+        panelIzquierdo.add(formulario.getPanel(), BorderLayout.NORTH);
+
+        ventana.add(panelIzquierdo, BorderLayout.WEST); // Formulario compacto a la izquierda
+        ventana.add(panelTabla, BorderLayout.CENTER);   // Tabla en el centro
 
         ventana.setVisible(true);
     }
