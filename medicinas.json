@@ -1,28 +1,30 @@
 [
   {
-	"codigo":"p001"
-        "nombre":"paracetamol"
-        "laboratorio":"bayer"
-        "preio":"0.95"
-         "cantidad": "23"
+    "codigo": "p001",
+    "nombre": "paracetamol",
+    "laboratorio": "bayer",
+    "precio": 0.95,
+    "cantidad": 23
   },
-  {	"codigo":"p002"
-        "nombre":"paracetamol"
-        "laboratorio":"Mk"
-        "preio":"0.95"
-         "cantidad": "23"
+  {
+    "codigo": "p002",
+    "nombre": "paracetamol",
+    "laboratorio": "Mk",
+    "precio": 0.95,
+    "cantidad": 23
   },
-  {	"codigo":"p003"
-        "nombre":"paracetamol"
-        "laboratorio":"bayer"
-        "preio":"0.95"
-         "cantidad": "23"
+  {
+    "codigo": "p003",
+    "nombre": "paracetamol",
+    "laboratorio": "bayer",
+    "precio": 0.95,
+    "cantidad": 23
   },
-  { 	"codigo":"p004"
-        "nombre":"paracetamol"
-        "laboratorio":"bayer"
-        "preio":"0.95"
-         "cantidad": "23"
-  },
-		
+  {
+    "codigo": "p004",
+    "nombre": "paracetamol",
+    "laboratorio": "bayer",
+    "precio": 0.95,
+    "cantidad": 23
+  }
 ]

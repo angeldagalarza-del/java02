@@ -4,8 +4,9 @@ import vic.dominio.Medicina;
 import java.util.List;
 import java.util.Locale;
 
-public class MedicinaConsola {
+public class MedicinaConsola implements MedicinaSalida {
     // Métodos
+    @Override
     public void show(List<Medicina> lista) {
         int contador = 0;
         for (Medicina medicina : lista) {

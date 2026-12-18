@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de Medicinas</title>
+  <style>
+    body   { font-family: Arial, sans-serif; margin: 2rem; }
+    h1     { color: #1a4f8b; }
+    table  { border-collapse: collapse; min-width: 480px; }
+    th, td { border: 1px solid #999; padding: 6px 12px; text-align: left; }
+    th     { background: #1a4f8b; color: #fff; }
+    tr:nth-child(even) { background: #f2f6fa; }
+    td.num { text-align: right; }
+  </style>
+</head>
+<body>
+  <h1>Lista de Medicinas</h1>
+  <ListaMedicinas>
+</body>
+</html>
