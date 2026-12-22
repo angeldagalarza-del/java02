@@ -1,0 +1,21 @@
+# "name" evita que Docker mezcle este proyecto con el de farmacia (la carpeta se llama igual)
+name: aerolinea
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql_aerolinea
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: aerolineadb
+      MYSQL_USER: admin
+      MYSQL_PASSWORD: admin
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      # Se ejecuta solo la primera vez (cuando el volumen está vacío)
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  mysql_data:

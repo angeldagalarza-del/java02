@@ -1,0 +1,17 @@
+{
+  "tipoEntrada": "BD",
+  "tipoSalida": "HTML",
+  "nombreArchivoHTML": "salida.html",
+  "nombrePlantillaHTML": "PlantillaHTML.txt",
+  "nombreArchivoLog": "salida.log",
+  "DB_Database": "jdbc:mysql://localhost:3308/aerolineadb",
+  "DB_User": "admin",
+  "DB_Password": "admin",
+  "archivos": [
+    {"nombreArchivo": "datos/aeropuertos.json", "tipoDato": "aeropuerto"},
+    {"nombreArchivo": "datos/aviones.json", "tipoDato": "avion"},
+    {"nombreArchivo": "datos/vuelos.json", "tipoDato": "vuelo"},
+    {"nombreArchivo": "datos/pasajeros.json", "tipoDato": "pasajero"},
+    {"nombreArchivo": "datos/boletos.json", "tipoDato": "boleto"}
+  ]
+}
